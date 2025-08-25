@@ -1,0 +1,92 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+main {
+    width: 100%;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.hero {
+    text-align: center;
+    padding: 30px;
+    margin: 10px auto;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 12px;
+}
+
+.hero p {
+    font-size: 1rem;
+    color: gray;
+}
+
+.content {
+    width: 80%;
+    margin: auto;
+    /* Changes */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.test {
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    margin-left: -10%;
+    width: 70%;
+    /* align-items: center; */
+    /* justify-content: center; */
+    position: relative;
+}
+
+.time {
+    flex: 1;
+    text-align: right;
+    color: gray;
+}
+
+.des {
+    flex: 1;
+    width: 50%;
+    font-size: 1.1rem;
+}
+
+.test .dot {
+    position: relative;
+    height: 20px;
+    width: 20px;
+    background-color: black;
+    border-radius: 50%;
+}
+
+.test .dot::before {
+    position: absolute;
+    content: "";
+    height: 75px;
+    width: 4px;
+    background-color: black;
+    transform: translate(8px, 5px);
+    z-index: -1;
+}
+
+.test:last-child .dot::before {
+    height: 0;
+    width: 0;
+    background-color: transparent;
+}
+
+.test .time {
+    color: gray;
+}
+
+.des {
+    font-size: 1.1rem;
+    flex: 1;
+}
